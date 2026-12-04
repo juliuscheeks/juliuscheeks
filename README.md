@@ -42,7 +42,7 @@ and secure software development practices.
 
 ### Cybersecurity
 
-- Software Security Risk Management
+- Software Security Risk Management (ex. Threat Analysis)
 - Secure Software Development Lifecycle
 - Vulnerability Assessment
 - Security Requirements Verification
